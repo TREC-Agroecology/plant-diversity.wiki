@@ -1,7 +1,5 @@
 ## Plant Diversity NEON Sampling at TREC
 
-- [Detailed protocol](https://data.neonscience.org/documents/10179/2139401/NEON.DOC.014042vE/4fd3da49-d133-497a-951c-0abc8740c9b4?version=1.0)
-
 ### Sampling Dates
 
 - 2018
