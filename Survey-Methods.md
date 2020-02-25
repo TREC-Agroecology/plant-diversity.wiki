@@ -12,6 +12,8 @@
 
 - 4 replicates at TREC
 - 20m2 plot at (`Block`)
+- 01 time per year, a goal for completion in the dry season.
+
  - Block 1
       - historically agricultural soil
  - Block 4
