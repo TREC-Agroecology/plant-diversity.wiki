@@ -8,3 +8,4 @@ Browse the pages of the wiki to stay up-to-date on our methods and activities.
 
 ### NEON Plant Diversity at TREC
 - [Survey Methods](https://github.com/TREC-Agroecology/plant-diversity/wiki/Survey-Methods) : for TREC
+- [Experimental Design](https://github.com/TREC-Agroecology/plant-diversity/wiki/Experimental-Design) : Plot and sub plots
