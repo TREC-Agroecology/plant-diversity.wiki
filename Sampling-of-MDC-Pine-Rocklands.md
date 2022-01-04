@@ -6,8 +6,8 @@
 
 ### NEON Sampling Design
 
-- Three (3) replicates at each `location` when possible.
-- Three (3) 20m2 plot at `site`.
+- Three (3) replicates at each `site` when possible.
+- Three (3) 20m2 plot at `plot`.
 	- `Center`, `Edge`, `Lawn`.
 - One (1) time per year, a goal for completion in the rainy season.
 
@@ -16,7 +16,7 @@
 - One (1) was rocky glade mixed marl soil prairie/ hammock.
 - One (1) was mostly hammock.  
 
-- 20m2 plot has 20 subplots
+- 20m2 plot has 20 subplots at `subplot`.
  - Four (4) 100m2 subplots:
    - South: `31`, `32`
    - North: `40`, `41`
